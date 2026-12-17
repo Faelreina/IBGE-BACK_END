@@ -1,0 +1,9 @@
+# Dependências e arquivos locais sensíveis
+node_modules/
+.env
+.env.local
+
+# Logs e sistema
+npm-debug.log*
+.DS_Store
+Thumbs.db
